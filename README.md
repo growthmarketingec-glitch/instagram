@@ -4,7 +4,7 @@ Espacio de trabajo para crear contenido de Instagram con Claude Code.
 
 ## Crédito
 
-Las skills de `.claude/skills/ig-*` y la plantilla `instagram/voice.md` vienen de
+Las skills de `.claude/skills/ig-*` y la plantilla `plantilla/voice.md` vienen de
 [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill)
 (commit `d03c56bb598be770c60b201f94237e5d1a4268a6`), de Jake Schincariol,
 publicado bajo licencia MIT. Ver [LICENSE](LICENSE).
