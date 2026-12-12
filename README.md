@@ -11,28 +11,16 @@ publicado bajo licencia MIT. Ver [LICENSE](LICENSE).
 
 ## Estructura
 
-- `.claude/skills/ig-*` — las skills (reel, caption, carousel, story, plan, audit, etc.).
-- `instagram/voice.md` — tu perfil de voz. Completalo primero: todas las skills lo leen.
-- `instagram/log.md` — historial de reels aprobados.
-- `CLAUDE.md` — instrucciones para Claude en cada sesión.
+- `clientes/<marca>/`: una carpeta por cliente (marca en `voice.md`, `ideas.md`, `log.md`, planes).
+- `plantilla/`: lo que se copia al crear un cliente.
+- `.claude/skills/`: las skills `ig-*`, más `/nuevo-cliente` y `/cliente`.
+- `CLAUDE.md`: instrucciones para Claude en cada sesión.
 
 ## Uso
 
-1. Al abrir una sesión, enlazá la carpeta (Claude lo hace solo, según `CLAUDE.md`):
+1. Abrí una sesión de Claude Code en la nube con este repo.
+2. Cliente nuevo: `/nuevo-cliente Panadería Sol`. Claude te pregunta por la marca y la guarda.
+3. Elegir cliente: `/cliente Panadería Sol` (o simplemente nombralo).
+4. Pedí contenido: `/ig-reel <idea>`, `/ig-plan`, `/ig-caption`, `/ig-carousel`, `/ig-story`...
 
-   ```bash
-   ln -sfn "$PWD/instagram" ~/.claude/instagram
-   ```
-
-2. Pedí un reel:
-
-   ```
-   /ig-reel <idea>
-   ```
-
-   Ejemplo: `/ig-reel bajamos el tiempo de propuestas de 5 horas a 20 minutos con una plantilla`
-
-   Devuelve hooks puntuados, el guion hablado, el texto en pantalla y una hoja de
-   tiempos. Al responder "yes", se agrega al historial en `instagram/log.md`.
-
-Nada se publica en Instagram: vos grabás y publicás.
+Claude guarda todo en GitHub solo. Nada se publica en Instagram: vos grabás y publicás.
